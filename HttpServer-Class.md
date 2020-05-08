@@ -15,7 +15,7 @@ Route
 
 In the first parameter, you pass `Web Server` object returned from 4D's `Web Server` command. Starting from 4D v18 R3, 4D supports hosting multiple web servers, one is main database, and the others are one per component. So this parameter is used to tell the component which web server is talking to the component.
 
-In the optional second parameter, you can pass an object that consists of the options of the web server. It calls `This.setOption` internally. Please refer to it for more detail.
+In the optional second parameter, you can pass an object that consists of the options of the web server. It calls `This.setOption()` internally. Please refer to it for more detail.
 
 #### Example
 
