@@ -22,7 +22,7 @@ In the optional second parameter, you can pass an object that consists of the op
 ```4D
 C_OBJECT($cs_o;$app_o)
 $cs_o:=import HttpServer // Get class store of the component
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 ```
 
 ## Properties
@@ -48,7 +48,7 @@ It returns object that contains result message returned from 4D's Web Server.sta
 ```4D
 C_OBJECT($cs_o;$app_o;$result_o)
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $result_o:=$app_o.start()
 ```
 
@@ -66,7 +66,7 @@ This function is called to stop 4D HTTP server.
 ```4D
 C_OBJECT($cs_o;$app_o)
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $app_o.stop()
 ```
 
@@ -87,7 +87,7 @@ It returns object that contains result message returned from 4D's Web Server.sta
 ```4D
 C_OBJECT($cs_o;$app_o;$result_o)
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $result_o:=$app_o.restart()
 ```
 
@@ -123,7 +123,7 @@ This will overwrite the values of the each option. Even when passing `options` o
 ```4D
 C_OBJECT($cs_o;$app_o;$options_o)
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $options_o:=New object("HTTPPort";8080)
 $app_o.setOption($options_o)
 ```
@@ -131,7 +131,7 @@ $app_o.setOption($options_o)
 ```4D
 C_OBJECT($cs_o;$app_o)
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $app_o.setOption("HTTPPort";8080)
 ```
 
@@ -159,7 +159,7 @@ If no parameter was passed, it returns `options` object that contains all the We
 ```4D
 C_OBJECT($cs_o;$app_o;$options_o)
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $options_o:=$app_o.getOption()
 // then $options_o["HTTPPort"] will return
 // the HTTP port.
@@ -169,7 +169,7 @@ $options_o:=$app_o.getOption()
 C_OBJECT($cs_o;$app_o)
 C_LONGINT($httpPort_l)
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $httpPort_l:=$app_o.getOption("HTTPPort")
 ```
 
@@ -195,7 +195,7 @@ This setting is the same with the one when you pass `dynamicFolder` key to the `
 C_OBJECT($cs_o;$app_o;$folder_o)
 $folder_o:=Folder(fk database folder).folder("WebFolderDynamic")
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $app_o.setDynamicFolder($folder_o)
 // is the same as
 $app_o.setOption("dynamicFolder";$folder_o)
@@ -218,7 +218,7 @@ Unlike `HttpServer.setOption()`, `HttpServer.getOption()` does not return the va
 ```4D
 C_OBJECT($cs_o;$app_o;$folder_o)
 $cs_o:=import HttpServer
-$app_o:=$cs_o.HttpServer.new()
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $folder_o:=$app_o.getDynamicFolder()
 ```
 
