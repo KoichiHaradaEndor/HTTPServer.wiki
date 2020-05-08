@@ -12,7 +12,7 @@ Route
 |-----|-----|-----|-----|-----|
 |return|object|&#x2190;|Router object||
 
-The constructor just creates a `Rouer` object on memory. So you must register it to the main application using `HttpServer.use(Router)` or `VirtualHost.use(Router)` function after you've finished to add routes to the `Router`.
+The constructor just creates a `Router` object on memory. So you must register it to the main application using `HttpServer.use(Router)` or `VirtualHost.use(Router)` function after you've finished to add routes to the `Router`.
 
 #### Example
 
