@@ -56,8 +56,9 @@ To respond when a request is made to "/foo" request path:
 Registering one formula:
 
 ```4D
-C_OBJECT($app_o)
-$app_o:=new HttpServer
+C_OBJECT($cs_o;$app_o)
+$cs_o:=importHttpServer
+$app_o:=$cs_o.HttpServer.new(Web Server)
 $app_o.all("/foo";Formula(MethodName))
 ```
 
