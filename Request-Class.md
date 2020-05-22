@@ -71,20 +71,20 @@ The query string and also request body (please refer to the `Request.body`) are 
 when the request contains `param=value`
 
 ```
-$req.query["param"] gets "value"
+$req.query["param"] returns "value"
 ```
 
 when the request contains `param[]=value1&param[]=value2`
 
 ```
-$req.query["param"] gets ["value1", "value2"]
+$req.query["param"] returns ["value1", "value2"]
 ```
 
 when the request contains `param[sub1]=value1&param[sub2]=value2`
 
 ```
-$req.query["param"]["sub1"] gets "value1"
-$req.query["param"]["sub2"] gets "value2"
+$req.query["param"]["sub1"] returns "value1"
+$req.query["param"]["sub2"] returns "value2"
 ```
 
 Note:
@@ -93,7 +93,7 @@ If duplicate param name present without bracket pair, the value will be overwrit
 when the request contains `param=value1&param=value2`
 
 ```
-$req.query["param"] gets "value2"
+$req.query["param"] returns "value2"
 ```
 
 ---
