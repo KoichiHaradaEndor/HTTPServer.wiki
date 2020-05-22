@@ -307,20 +307,6 @@ If `status` code is omitted, it defaults to 302 ("Found").
 
 ---
 
-`Response` **Response.redirect** (status; path)
-
-|Name|Type||Description||
-|-----|-----|-----|-----|-----|
-|status|longint|&#x2192;|Status code|optional|
-|path|text|&#x2192;|Redirect destination path||
-|return|object|&#x2190;|Response object||
-
-This function is used to tell user agent to redirect to the specified `path` with the specified `status` code.
-
-If `status` code is omitted, it defaults to 302 ("Found").
-
----
-
 `Response` **Response.render** (path; locals; callback)
 
 |Name|Type||Description||
