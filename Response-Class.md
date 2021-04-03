@@ -73,7 +73,7 @@ Note it does not send file as response. Using `Response.download()` function doe
 |Name|Type||Description||
 |-----|-----|-----|-----|-----|
 |cookieName|text|&#x2192;|Name of the cookie to be cleared||
-|options|object|&#x2192;|Options of the cookie||
+|options|object|&#x2192;|Options of the cookie|optional|
 |return|object|&#x2190;|Response object||
 
 This function is used to tell browser to clear browser cookie specified by `cookieName`. This is done by setting maxAge property value to 0.
@@ -88,7 +88,7 @@ Note that `options` must identical to the existing cookie except expires and max
 |-----|-----|-----|-----|-----|
 |cookieName|text|&#x2192;|Name of the cookie||
 |cookieValue|text or object|&#x2192;|Cookie value||
-|options|object|&#x2192;|Options of the cookie||
+|options|object|&#x2192;|Options of the cookie|optional|
 |return|object|&#x2190;|Response object||
 
 This function is used to set cookie name and value.
