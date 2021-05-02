@@ -9,6 +9,26 @@ There is no constructor for the `Request` object. The object is created by `Http
 
 ## Properties
 
+**Request.baseUrl**
+
+Contains a path on which a router instance was mounted.
+
+When a router is mounted on a path like follow:
+
+```4d
+$router_o.get("/path2"; Formula(Method1))
+$app_o.use("/path1";$router_o)
+```
+
+In `Method1`, `Request.baseUrl` returns "/path1". This is useful when building a path:
+
+```4d
+// following code will return /path1/path2.html file
+$response_o.sendFile($request_o.baseUrl+"/path2.html")
+```
+
+---
+
 **Request.body**
 
 Contains object type key-value pairs or collection that was submitted in request body. By default, it is undefined, and is populated when the request's Content-Type header value is either application/x-www-form-urlencoded or application/json.
