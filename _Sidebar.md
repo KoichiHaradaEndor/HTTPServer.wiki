@@ -1,34 +1,41 @@
-<details><summary>Shared Component Method</summary><div>
+<details>
+<summary>Shared Component Method</summary>
 
 * import HttpServer
 * OnWebConnection
+</details>
 
-</div></details>
+<details>
+<summary>HttpServer</summary>
 
-<details><summary>HttpServer</summary><div>
+</details>
 
-</div></details>
+<details>
+<summary>Request</summary>
 
-<details><summary>Request</summary><div>
+</details>
 
-</div></details>
+<details>
+<summary>Response</summary>
 
-<details><summary>Response</summary><div>
+</details>
 
-</div></details>
+<details>
+<summary>Route</summary>
 
-<details><summary>Route</summary><div>
+</details>
 
-</div></details>
+<details>
+<summary>Router</summary>
 
-<details><summary>Router</summary><div>
+</details>
 
-</div></details>
+<details>
+<summary>SingleRoute</summary>
 
-<details><summary>SingleRoute</summary><div>
+</details>
 
-</div></details>
+<details>
+<summary>VirtualHost</summary>
 
-<details><summary>VirtualHost</summary><div>
-
-</div></details>
+</details>
