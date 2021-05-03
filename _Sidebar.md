@@ -2,7 +2,7 @@
 <summary>Shared Component Method</summary>
 
 * [import HttpServer](https://github.com/KoichiHaradaEndor/HTTPServer/wiki#cs-import-httpserver-)
-* OnWebConnection
+* [OnWebConnection](https://github.com/KoichiHaradaEndor/HTTPServer/wiki#void-onwebconnection-webserver-remoteip-hostip)
 </details>
 
 <details>
