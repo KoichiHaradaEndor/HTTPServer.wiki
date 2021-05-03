@@ -1,7 +1,7 @@
 <details>
 <summary>Shared Component Method</summary>
 
-* import HttpServer
+* [import HttpServer](https://github.com/KoichiHaradaEndor/HTTPServer/wiki#cs-import-httpserver-)
 * OnWebConnection
 </details>
 
