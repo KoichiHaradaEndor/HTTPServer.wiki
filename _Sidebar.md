@@ -1,3 +1,8 @@
+<details><summary>Shared Component Method</summary><div>
+* import HttpServer
+* OnWebConnection
+</div></details>
+
 <details><summary>HttpServer</summary><div>
 
 </div></details>
