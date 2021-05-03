@@ -85,6 +85,15 @@ _**Methods**_
 <details>
 <summary>Route</summary>
 
+_**Methods**_
+* [Route.all()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Route-Class#void-callerobjall-path-callback)
+* [Route.delete()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Route-Class#void-callerobjdelete-path-callback)
+* [Route.get()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Route-Class#void-callerobjget-path-callback)
+* [Route.method()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Route-Class#void-callerobjmethod-verb-path-callback)
+* [Route.post()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Route-Class#void-callerobjpost-path-callback)
+* [Route.put()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Route-Class#void-callerobjput-path-callback)
+* [Route.use()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Route-Class#void-callerobjuse-path-callback)
+
 </details>
 
 <details>
