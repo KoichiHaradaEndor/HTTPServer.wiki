@@ -33,9 +33,22 @@ _**Methods**_
 <details>
 <summary>Request</summary>
 
-* _**Constructor**_
-* _**Properties**_
-* _**Methods**_
+_**Properties**_
+* [Request.baseUrl](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestbaseurl)
+* [Request.body](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestbody)
+* [Request.cookies](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestcookies)
+* [Request.hostname](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requesthostname)
+* [Request.ip](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestip)
+* [Request.method](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestmethod)
+* [Request.path](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestpath)
+* [Request.protocol](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestprotocol)
+* [Request.query](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestquery)
+* [Request.secure](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestsecure)
+* [Request.xhr](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#requestxhr)
+
+_**Methods**_
+* [Request.accepts()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#text-requestaccepts-candidates)
+* [Request.get()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Request-Class#text-requestget-fieldname)
 
 </details>
 
