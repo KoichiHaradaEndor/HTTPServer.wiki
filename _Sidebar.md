@@ -22,6 +22,11 @@ _**Methods**_
 * [HttpServer.start()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#object-httpserverstart-)
 * [HttpServer.stop()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#text-httpserverstop-)
 * [HttpServer.restart()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#object-httpserverrestart-)
+* [HttpServer.setOption()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#void-httpserversetoption-options)
+* [HttpServer.getOption()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#object-httpservergetoption-)
+* [HttpServer.setDynamicFolder()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#void-httpserversetdynamicfolder-dynamicfolder)
+* [HttpServer.getDynamicFolder()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#object-httpservergetdynamicfolder-)
+* [HttpServer.route()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#singleroute-httpserverroute-path)
 
 </details>
 
