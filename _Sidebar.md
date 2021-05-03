@@ -15,10 +15,18 @@
 <details>
 <summary>HttpServer</summary>
 
+* _**Constructor**_
+* _**Properties**_
+* _**Methods**_
+
 </details>
 
 <details>
 <summary>Request</summary>
+
+* _**Constructor**_
+* _**Properties**_
+* _**Methods**_
 
 </details>
 
