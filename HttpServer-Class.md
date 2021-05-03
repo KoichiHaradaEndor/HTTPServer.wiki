@@ -27,7 +27,7 @@ $app_o:=$cs_o.HttpServer.new(Web Server)
 
 ## Properties
 
-## Functions
+## Methods
 
 ### Starts or stops HTTP server
 
