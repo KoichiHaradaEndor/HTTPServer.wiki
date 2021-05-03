@@ -16,10 +16,10 @@
 <summary>HttpServer</summary>
 
 _**Constructor**_
-
-_**Properties**_
+* [HttpServer.new()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#constructor)
 
 _**Methods**_
+* [app.start()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#object-httpserverstart-)
 
 </details>
 
