@@ -1,14 +1,14 @@
-* HttpServer
+<details><summary>HttpServer</summary><div>
 
-* Request
+</div></details>
+
+<details><summary>Request</summary><div>
+
+</div></details>
+
+*
 * Response
 * Route
 * Router
 * SingleRoute
 * VirtualHost
-<details><summary>すごく長い文章とかプログラムとか</summary><div>
-
-```python
-print('Hello world!')
-```　
-</div></details>
