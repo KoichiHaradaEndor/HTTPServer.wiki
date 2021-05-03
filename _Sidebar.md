@@ -8,16 +8,16 @@
 <details>
 <summary>Shared Component Method</summary>
 
-* [import HttpServer()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki#cs-import-httpserver-)
-* [OnWebConnection()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki#void-onwebconnection-webserver-remoteip-hostip)
+[import HttpServer()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki#cs-import-httpserver-)
+[OnWebConnection()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki#void-onwebconnection-webserver-remoteip-hostip)
 </details>
 
 <details>
 <summary>HttpServer</summary>
 
-* _**Constructor**_
-* _**Properties**_
-* _**Methods**_
+_**Constructor**_
+_**Properties**_
+_**Methods**_
 
 </details>
 
