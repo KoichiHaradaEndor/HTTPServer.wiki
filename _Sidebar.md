@@ -55,6 +55,31 @@ _**Methods**_
 <details>
 <summary>Response</summary>
 
+_**Properties**_
+* [Response.locals](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#responselocals)
+
+_**Methods**_
+* [Response.append()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responseappend-fieldname-fieldvalue)
+* [Response.attachment()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responseattachment-filename)
+* [Response.clearCookie()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responseclearcookie-cookiename-options)
+* [Response.cookie()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsecookie-cookiename-cookievalue-options)
+* [Response.download()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsedownload-filepath-filename-options-callback)
+* [Response.end()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responseend-)
+* [Response.format()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responseformat-mimetypes)
+* [Response.get()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#text-or-collection-responseget-fieldname)
+* [Response.json()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsejson-content)
+* [Response.links()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responselinks-object)
+* [Response.location()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responselocation-path)
+* [Response.redirect()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responseredirect-status-path)
+* [Response.render()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responserender-path-locals-callback)
+* [Response.send()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsesend-body)
+* [Response.sendFile()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsesendfile-path-options-callback)
+* [Response.sendStatus()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsesendstatus-status)
+* [Response.set()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responseset-headername-headervalue)
+* [Response.status()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsestatus-status)
+* [Response.type()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsetype-type)
+* [Response.vary()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Response-Class#response-responsevary-value)
+
 </details>
 
 <details>
