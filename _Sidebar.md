@@ -112,4 +112,10 @@ _**Constructor**_
 <details>
 <summary>VirtualHost</summary>
 
+_**Constructor**_
+* [VirtualHost.new()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/VirtualHost-Class#constructor)
+
+_**Methods**_
+* [VirtualHost.route()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/VirtualHost-Class#singleroute-virtualhostroute-path)
+
 </details>
