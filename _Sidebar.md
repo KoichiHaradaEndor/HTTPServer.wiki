@@ -99,6 +99,9 @@ _**Methods**_
 <details>
 <summary>Router</summary>
 
+_**Constructor**_
+* [Router.new()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/Router-Class#constructor)
+
 </details>
 
 <details>
