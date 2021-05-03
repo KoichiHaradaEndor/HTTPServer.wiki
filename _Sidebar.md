@@ -19,7 +19,9 @@ _**Constructor**_
 * [HttpServer.new()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#constructor)
 
 _**Methods**_
-* [app.start()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#object-httpserverstart-)
+* [HttpServer.start()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#object-httpserverstart-)
+* [HttpServer.stop()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#text-httpserverstop-)
+* [HttpServer.restart()](https://github.com/KoichiHaradaEndor/HTTPServer/wiki/HttpServer-Class#object-httpserverrestart-)
 
 </details>
 
