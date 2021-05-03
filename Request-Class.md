@@ -132,7 +132,7 @@ Boolean property which is true if the X-Requested-With request header is "XMLHtt
 
 ## Methods
 
-`text` **Request.accepts** (candidates)
+### `text` **Request.accepts** (candidates)
 
 |Name|Type||Description||
 |-----|-----|-----|-----|-----|
@@ -160,7 +160,7 @@ $contentType_t:=$req_o.accept("text/html")
 
 ---
 
-`text` **Request.get** (fieldName)
+### `text` **Request.get** (fieldName)
 
 |Name|Type||Description||
 |-----|-----|-----|-----|-----|
